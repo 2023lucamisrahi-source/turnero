@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Turnero - Consultas médicas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="contenedor">
+
+        <!-- zona de chat -->
+        <section class="zona-chat" aria-label="zona de chat">
+
+            <header class="encabezado">
+                <h1>Turnero</h1>
+                <p>Asistente de consultas médicas</p>
+            </header>
+
+            <div class="mensajes" id="mensajes">
+                <div class="mensaje asistente">
+                    ¡Hola! Bienvenido a Turnero.
+                    ¿En qué podemos ayudarte?
+                    Podés consultarnos sobre turnos,
+                    especialidades y horarios médicos.
+                </div>
+            </div>
+
+        </section>
+
+        <!-- zona de escritura -->
+        <section class="zona-escritura" aria-label="zona de escritura">
+
+            <form id="formulario">
+                <input
+                    type="text"
+                    id="consulta"
+                    placeholder="Escribí tu consulta..."
+                    autocomplete="off"
+                    required
+                >
+
+                <button type="submit">Enviar</button>
+            </form>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
