@@ -1,0 +1,157 @@
+
+/* Configuración general */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f2fa;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Contenedor principal */
+.contenedor {
+    width: 100%;
+    max-width: 550px;
+    height: 850px;
+    max-height: 90vh;
+    background: #d99ce8;
+    border-radius: 30px;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 10px 30px rgba(100, 50, 120, 0.15);
+}
+
+/* zona de chat */
+.zona-chat {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+}
+
+.encabezado {
+    text-align: center;
+    padding: 15px;
+    color: #34213d;
+}
+
+.encabezado h1 {
+    font-size: 30px;
+    margin-bottom: 5px;
+}
+
+.encabezado p {
+    font-size: 14px;
+    color: #63466d;
+}
+
+.mensajes {
+    flex: 1;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 15px 5px;
+}
+
+.mensaje {
+    max-width: 85%;
+    padding: 14px 18px;
+    border-radius: 18px;
+    font-size: 15px;
+    line-height: 1.5;
+    white-space: pre-line;
+}
+
+.asistente {
+    background: white;
+    color: #333;
+    align-self: flex-start;
+    border-bottom-left-radius: 5px;
+}
+
+.usuario {
+    background: #8460b4;
+    color: white;
+    align-self: flex-end;
+    border-bottom-right-radius: 5px;
+}
+
+/* zona de escritura */
+.zona-escritura {
+    background: #e5edf2;
+    border-radius: 25px;
+    padding: 20px;
+    margin-top: 15px;
+}
+
+#formulario {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+input {
+    flex: 1;
+    min-width: 0;
+    padding: 15px;
+    border: none;
+    border-radius: 15px;
+    outline: none;
+    font-size: 14px;
+    background: white;
+}
+
+button {
+    padding: 15px 18px;
+    border: none;
+    border-radius: 15px;
+    background: #8460b4;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #68449b;
+}
+
+/* Adaptación a celulares */
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    .contenedor {
+        height: 90vh;
+        max-height: 850px;
+        padding: 15px;
+        border-radius: 22px;
+    }
+
+    .encabezado h1 {
+        font-size: 25px;
+    }
+
+    .zona-escritura {
+        padding: 12px;
+    }
+
+    input {
+        padding: 13px 10px;
+    }
+
+    button {
+        padding: 13px;
+    }
+}
